@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pth
+*.pyc
+.DS_Store
+dataset/
+.ipynb_checkpoints/
+static/
+attendance.csv
+unknown/
+

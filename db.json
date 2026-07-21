@@ -1,0 +1,30 @@
+{
+  "organizations": {
+    "1": {
+      "id": "a7b0856c-0202-4cbe-bc13-e79e836a2e30",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "$2b$12$IMLw0iyNY6WZgm6WKKcWXuxlWf9TGwN8bdv5B8gnZxmnVxHjaxpC."
+    }
+  },
+  "members": {
+    "1": {
+      "id": "75ade81b-4a45-42aa-a999-07f80bbe548d",
+      "org_id": "a7b0856c-0202-4cbe-bc13-e79e836a2e30",
+      "name": "Azizur Rahman"
+    },
+    "2": {
+      "id": "4b770076-2611-417b-b649-b4dda3d8ec03",
+      "org_id": "a7b0856c-0202-4cbe-bc13-e79e836a2e30",
+      "name": "Nakib Uddin"
+    }
+  },
+  "attendance": {
+    "1": {
+      "org_id": "a7b0856c-0202-4cbe-bc13-e79e836a2e30",
+      "name": "Azizur Rahman",
+      "timestamp": "2026-07-21 13:33:44",
+      "confidence": 0.701
+    }
+  }
+}
